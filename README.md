@@ -9,6 +9,14 @@ Assumes that you have MelonLoader installed, and that that the SUPERHOT director
 ```
 ./build.sh
 ```
+On Windows PowerShell:
+```
+.\build.ps1
+```
+Use `-GameDir` to specify a different SUPERHOT installation directory:
+```
+.\build.ps1 -GameDir "C:\Program Files\SUPERHOT"
+```
 
 # License 
 [MIT](LICENSE)
